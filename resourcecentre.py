@@ -49,10 +49,10 @@ def menu():
 
 
 def go():
-    x = menu()
-    while x != 0:
+    choice = menu()
+    while choice != 0:
 
-        if x == 1:
+        if choice == 1:
             print("")
             print("==============================================")
             print("Add an item")
@@ -74,7 +74,7 @@ def go():
             else:
                 print("Invalid item type.")
 
-        elif x == 2:
+        elif choice == 2:
             print("")
             print("==============================================")
             print("Display available items")
@@ -86,7 +86,7 @@ def go():
                 if i[2] == "Yes":
                     print(i[0], i[1])
 
-        elif x == 3:
+        elif choice == 3:
             print("")
             print("==============================================")
             print("Loan an item")
@@ -122,7 +122,7 @@ def go():
             else:
                 print("Invalid item type.")
 
-        elif x == 4:
+        elif choice == 4:
             print("")
             print("==============================================")
             print("Return an item")
@@ -147,14 +147,14 @@ def go():
                         print("Laptop", tag, "returned.")
             else:
                 print("Invalid item type.")
-        elif x == 5:
+        elif choice == 5:
             print("Cameras available:", count_available(c))
             print("Laptops available:", count_available(l))
 
         else:
             print("Invalid choice.")
 
-        x = menu()
+        choice = menu()
 
     print("Good bye.")
 
